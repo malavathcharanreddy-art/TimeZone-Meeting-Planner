@@ -1,0 +1,2 @@
+nicegui>=2.20
+tzdata>=2024.1
